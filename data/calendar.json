@@ -7710,7 +7710,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "5.1%",
-    "Actual": "",
+    "Actual": "3.9%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7722,7 +7722,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "0.8%",
-    "Actual": "",
+    "Actual": "-1.1%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7734,7 +7734,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "2.1%",
-    "Actual": "",
+    "Actual": "2.4%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7746,7 +7746,7 @@
     "Importance": 2,
     "Forecast": "2.7%",
     "Previous": "2.4%",
-    "Actual": "",
+    "Actual": "3.6%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7758,7 +7758,7 @@
     "Importance": 2,
     "Forecast": "2.2%",
     "Previous": "2.2%",
-    "Actual": "",
+    "Actual": "-1.6%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7770,7 +7770,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "3.1%",
-    "Actual": "",
+    "Actual": "0.6%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7782,7 +7782,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "52.5",
-    "Actual": "",
+    "Actual": "57",
     "Unit": "",
     "Scale": "",
     "Source": "TradingView"
@@ -7793,8 +7793,8 @@
     "Country": "AUD",
     "Importance": 1,
     "Forecast": "-0.4%",
-    "Previous": "-0.2%",
-    "Actual": "",
+    "Previous": "-0.1%",
+    "Actual": "0.4%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7805,8 +7805,8 @@
     "Country": "AUD",
     "Importance": 2,
     "Forecast": "1.5%",
-    "Previous": "1.8%",
-    "Actual": "",
+    "Previous": "3.2%",
+    "Actual": "1.5%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -11218,6 +11218,102 @@
     "Previous": "",
     "Actual": "",
     "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-13T23:50:00.000Z",
+    "Event": "Tankan Large Manufacturers Index",
+    "Country": "JPY",
+    "Importance": 3,
+    "Forecast": "",
+    "Previous": "24",
+    "Actual": "",
+    "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-13T23:50:00.000Z",
+    "Event": "Tankan Large Non-Manufacturing Index",
+    "Country": "JPY",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "35",
+    "Actual": "",
+    "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-13T23:50:00.000Z",
+    "Event": "Tankan Large Manufacturing Outlook",
+    "Country": "JPY",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "21",
+    "Actual": "",
+    "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-13T23:50:00.000Z",
+    "Event": "Tankan Non-Manufacturing Outlook",
+    "Country": "JPY",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "30",
+    "Actual": "",
+    "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-13T23:50:00.000Z",
+    "Event": "Tankan Small Manufacturing Outlook",
+    "Country": "JPY",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "12",
+    "Actual": "",
+    "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-13T23:50:00.000Z",
+    "Event": "Tankan Small Non-Manufacturing Outlook",
+    "Country": "JPY",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "10",
+    "Actual": "",
+    "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-14T00:01:00.000Z",
+    "Event": "Rightmove House Price Index MoM",
+    "Country": "GBP",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "-1.8%",
+    "Actual": "",
+    "Unit": "%",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-14T00:01:00.000Z",
+    "Event": "Rightmove House Price Index YoY",
+    "Country": "GBP",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "-0.2%",
+    "Actual": "",
+    "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
   }
