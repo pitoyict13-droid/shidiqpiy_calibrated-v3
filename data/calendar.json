@@ -1,29 +1,5 @@
 [
   {
-    "Date": "2026-11-26T05:00:00.000Z",
-    "Event": "Leading Economic Index Final",
-    "Country": "JPY",
-    "Importance": 2,
-    "Forecast": "",
-    "Previous": "0.4",
-    "Actual": "-1.5",
-    "Unit": "",
-    "Scale": "",
-    "Source": "TradingView"
-  },
-  {
-    "Date": "2026-11-26T09:00:00.000Z",
-    "Event": "M3 Money Supply Annual Growth",
-    "Country": "EUR",
-    "Importance": 2,
-    "Forecast": "3.5%",
-    "Previous": "3.5%",
-    "Actual": "3.6%",
-    "Unit": "%",
-    "Scale": "",
-    "Source": "TradingView"
-  },
-  {
     "Date": "2026-11-26T23:30:00.000Z",
     "Event": "Tokyo CPI ex All Food and Energy MoM",
     "Country": "JPY",
@@ -2402,6 +2378,16 @@
     "Source": "TradingView"
   },
   {
+    "Date": "2026-12-07T04:15:00-05:00",
+    "Event": "BOE Gov Bailey Speaks",
+    "Country": "GBP",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
+  },
+  {
     "Date": "2026-12-07T09:30:00.000Z",
     "Event": "Sentix Investor Confidence",
     "Country": "EUR",
@@ -2978,6 +2964,16 @@
     "Source": "TradingView"
   },
   {
+    "Date": "2026-12-09T04:10:00-05:00",
+    "Event": "ECB President Lagarde Speaks",
+    "Country": "EUR",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
+  },
+  {
     "Date": "2026-12-09T12:00:00.000Z",
     "Event": "MBA 5/1 ARM Contract Rate",
     "Country": "USD",
@@ -3396,6 +3392,16 @@
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-09T14:30:00-05:00",
+    "Event": "FOMC Press Conference",
+    "Country": "USD",
+    "Importance": 3,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
   },
   {
     "Date": "2026-12-09T23:50:00.000Z",
@@ -3926,6 +3932,26 @@
     "Source": "TradingView"
   },
   {
+    "Date": "2026-12-11T09:40:00-05:00",
+    "Event": "FOMC Member Barkin Speaks",
+    "Country": "USD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
+  },
+  {
+    "Date": "2026-12-11T09:40:00-05:00",
+    "Event": "FOMC Member Goolsbee Speaks",
+    "Country": "USD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
+  },
+  {
     "Date": "2026-12-11T19:00:00.000Z",
     "Event": "Baker Hughes Gas Rig Count",
     "Country": "USD",
@@ -3948,6 +3974,16 @@
     "Unit": "",
     "Scale": "",
     "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-11T14:15:00-05:00",
+    "Event": "FOMC Member Cook Speaks",
+    "Country": "USD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
   },
   {
     "Date": "2026-12-13T23:50:00.000Z",
