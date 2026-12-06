@@ -1,41 +1,5 @@
 [
   {
-    "Date": "2026-11-26T00:30:00.000Z",
-    "Event": "Building Capital Expenditure QoQ",
-    "Country": "AUD",
-    "Importance": 1,
-    "Forecast": "",
-    "Previous": "2.1%",
-    "Actual": "1.7%",
-    "Unit": "%",
-    "Scale": "",
-    "Source": "TradingView"
-  },
-  {
-    "Date": "2026-11-26T00:30:00.000Z",
-    "Event": "Plant Machinery Capital Expenditure QoQ",
-    "Country": "AUD",
-    "Importance": 1,
-    "Forecast": "",
-    "Previous": "-8.9%",
-    "Actual": "23.1%",
-    "Unit": "%",
-    "Scale": "",
-    "Source": "TradingView"
-  },
-  {
-    "Date": "2026-11-26T00:30:00.000Z",
-    "Event": "Private Capital Expenditure QoQ",
-    "Country": "AUD",
-    "Importance": 1,
-    "Forecast": "4.4%",
-    "Previous": "-3.6%",
-    "Actual": "12.2%",
-    "Unit": "%",
-    "Scale": "",
-    "Source": "TradingView"
-  },
-  {
     "Date": "2026-11-26T05:00:00.000Z",
     "Event": "Leading Economic Index Final",
     "Country": "JPY",
