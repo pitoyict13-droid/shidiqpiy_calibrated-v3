@@ -6648,5 +6648,17 @@
     "Unit": "",
     "Scale": "",
     "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-20T20:00:00.000Z",
+    "Event": "Westpac Consumer Confidence",
+    "Country": "NZD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "89.5",
+    "Actual": "",
+    "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
   }
 ]
