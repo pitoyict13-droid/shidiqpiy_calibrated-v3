@@ -2607,8 +2607,8 @@
     "Country": "JPY",
     "Importance": 2,
     "Forecast": "",
-    "Previous": "2344.4T",
-    "Actual": "",
+    "Previous": "2343T",
+    "Actual": "2345.7T",
     "Unit": "¥",
     "Scale": "T",
     "Source": "TradingView"
@@ -2619,8 +2619,8 @@
     "Country": "JPY",
     "Importance": 2,
     "Forecast": "",
-    "Previous": "1296T",
-    "Actual": "",
+    "Previous": "1295.9T",
+    "Actual": "1296.1T",
     "Unit": "¥",
     "Scale": "T",
     "Source": "TradingView"
@@ -2631,8 +2631,8 @@
     "Country": "NZD",
     "Importance": 2,
     "Forecast": "3%",
-    "Previous": "",
-    "Actual": "",
+    "Previous": "2.75%",
+    "Actual": "3%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -6645,6 +6645,18 @@
     "Actual": "",
     "Unit": "",
     "Scale": "M",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-23T02:00:00.000Z",
+    "Event": "Money Supply M3",
+    "Country": "NZD",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "461.5B",
+    "Actual": "",
+    "Unit": "NZ$",
+    "Scale": "B",
     "Source": "TradingView"
   }
 ]
