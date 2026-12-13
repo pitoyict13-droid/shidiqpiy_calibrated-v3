@@ -3558,6 +3558,16 @@
     "Source": "TradingView"
   },
   {
+    "Date": "2026-12-14T08:30:00-05:00",
+    "Event": "FOMC Member Musalem Speaks",
+    "Country": "USD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
+  },
+  {
     "Date": "2026-12-14T21:45:00.000Z",
     "Event": "Current Account",
     "Country": "NZD",
@@ -3738,6 +3748,16 @@
     "Source": "TradingView"
   },
   {
+    "Date": "2026-12-15T07:00:00-05:00",
+    "Event": "FOMC Member Bowman Speaks",
+    "Country": "USD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
+  },
+  {
     "Date": "2026-12-15T13:15:00.000Z",
     "Event": "Housing Starts",
     "Country": "CAD",
@@ -3894,6 +3914,16 @@
     "Source": "TradingView"
   },
   {
+    "Date": "2026-12-15T10:00:00-05:00",
+    "Event": "FOMC Member Bowman Speaks",
+    "Country": "USD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
+  },
+  {
     "Date": "2026-12-15T17:00:00.000Z",
     "Event": "NOPA Soybean Oil Stocks",
     "Country": "USD",
@@ -3904,6 +3934,26 @@
     "Unit": "",
     "Scale": "B",
     "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-15T13:15:00-05:00",
+    "Event": "FOMC Member Williams Speaks",
+    "Country": "USD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
+  },
+  {
+    "Date": "2026-12-15T14:20:00-05:00",
+    "Event": "BOC Gov Macklem Speaks",
+    "Country": "CAD",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
   },
   {
     "Date": "2026-12-15T21:00:00.000Z",
@@ -4588,6 +4638,16 @@
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-16T09:00:00-05:00",
+    "Event": "FOMC Member Bowman Speaks",
+    "Country": "USD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
   },
   {
     "Date": "2026-12-16T14:15:00.000Z",
