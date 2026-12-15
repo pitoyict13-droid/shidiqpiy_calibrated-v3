@@ -3420,7 +3420,7 @@
     "Importance": 1,
     "Forecast": "2.2%",
     "Previous": "0%",
-    "Actual": "",
+    "Actual": "2%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -3444,7 +3444,7 @@
     "Importance": 2,
     "Forecast": "-0.4%",
     "Previous": "0.2%",
-    "Actual": "",
+    "Actual": "-0.6%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -3455,8 +3455,8 @@
     "Country": "CAD",
     "Importance": 2,
     "Forecast": "",
-    "Previous": "0.2%",
-    "Actual": "",
+    "Previous": "0.1%",
+    "Actual": "-0.3%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -3468,7 +3468,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "170.4",
-    "Actual": "",
+    "Actual": "169.3",
     "Unit": "",
     "Scale": "",
     "Source": "TradingView"
@@ -3480,7 +3480,7 @@
     "Importance": 3,
     "Forecast": "",
     "Previous": "0.1%",
-    "Actual": "",
+    "Actual": "0.1%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -3492,7 +3492,7 @@
     "Importance": 3,
     "Forecast": "2.6%",
     "Previous": "3.1%",
-    "Actual": "",
+    "Actual": "2.4%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -3504,7 +3504,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "2%",
-    "Actual": "",
+    "Actual": "2%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -3516,7 +3516,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "0.4%",
-    "Actual": "",
+    "Actual": "-0.3%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -3528,7 +3528,7 @@
     "Importance": 1,
     "Forecast": "1.9%",
     "Previous": "1.8%",
-    "Actual": "",
+    "Actual": "1.7%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -3540,7 +3540,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "2%",
-    "Actual": "",
+    "Actual": "1.8%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -3551,8 +3551,8 @@
     "Country": "CAD",
     "Importance": 2,
     "Forecast": "",
-    "Previous": "3.09%",
-    "Actual": "",
+    "Previous": "3.03%",
+    "Actual": "2.48%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -3610,7 +3610,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "-2.7%",
-    "Actual": "",
+    "Actual": "6.7%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -4073,6 +4073,42 @@
     "Actual": "",
     "Unit": "",
     "Scale": "M",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-15T21:45:00.000Z",
+    "Event": "Current Account",
+    "Country": "NZD",
+    "Importance": 2,
+    "Forecast": "-9.5B",
+    "Previous": "-1.67B",
+    "Actual": "",
+    "Unit": "NZ$",
+    "Scale": "B",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-15T21:45:00.000Z",
+    "Event": "Current Account to GDP",
+    "Country": "NZD",
+    "Importance": 1,
+    "Forecast": "-3.7%",
+    "Previous": "-3.2%",
+    "Actual": "",
+    "Unit": "%",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-15T21:45:00.000Z",
+    "Event": "Current Account Annual",
+    "Country": "NZD",
+    "Importance": 2,
+    "Forecast": "-17.3B",
+    "Previous": "-14.6B",
+    "Actual": "",
+    "Unit": "NZ$",
+    "Scale": "B",
     "Source": "TradingView"
   },
   {
@@ -7014,6 +7050,18 @@
     "Source": "TradingView"
   },
   {
+    "Date": "2026-12-24T00:00:00.000Z",
+    "Event": "New Zealand-Budget balance-Budget Cash Balance*",
+    "Country": "NZD",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Unit": "NZ$",
+    "Scale": "B",
+    "Source": "TradingView"
+  },
+  {
     "Date": "2026-12-24T05:00:00.000Z",
     "Event": "Leading Economic Index Final",
     "Country": "JPY",
@@ -7335,6 +7383,66 @@
     "Actual": "",
     "Unit": "%",
     "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-28T13:30:00.000Z",
+    "Event": "Retail Inventories Ex Autos MoM Adv",
+    "Country": "USD",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "0.6%",
+    "Actual": "",
+    "Unit": "%",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-28T13:30:00.000Z",
+    "Event": "Wholesale Inventories MoM Adv",
+    "Country": "USD",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "0.9%",
+    "Actual": "",
+    "Unit": "%",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-28T13:30:00.000Z",
+    "Event": "Goods Trade Balance Adv",
+    "Country": "USD",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "-149.5B",
+    "Actual": "",
+    "Unit": "$",
+    "Scale": "B",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-28T15:30:00.000Z",
+    "Event": "Dallas Fed Manufacturing Index",
+    "Country": "USD",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "6.8",
+    "Actual": "",
+    "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-28T21:30:00.000Z",
+    "Event": "Fed Balance Sheet",
+    "Country": "USD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "6.74311T",
+    "Actual": "",
+    "Unit": "$",
+    "Scale": "T",
     "Source": "TradingView"
   }
 ]
