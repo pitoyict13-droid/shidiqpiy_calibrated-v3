@@ -5700,7 +5700,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "6.74311T",
-    "Actual": "",
+    "Actual": "6.74968T",
     "Unit": "$",
     "Scale": "T",
     "Source": "TradingView"
@@ -5711,8 +5711,8 @@
     "Country": "NZD",
     "Importance": 2,
     "Forecast": "",
-    "Previous": "-2.77B",
-    "Actual": "",
+    "Previous": "-2.84B",
+    "Actual": "-1.34B",
     "Unit": "NZ$",
     "Scale": "B",
     "Source": "TradingView"
@@ -5723,8 +5723,8 @@
     "Country": "NZD",
     "Importance": 2,
     "Forecast": "",
-    "Previous": "-7.52B",
-    "Actual": "",
+    "Previous": "-7.54B",
+    "Actual": "-8.56B",
     "Unit": "NZ$",
     "Scale": "B",
     "Source": "TradingView"
@@ -7583,7 +7583,7 @@
     "Country": "USD",
     "Importance": 1,
     "Forecast": "",
-    "Previous": "6.74311T",
+    "Previous": "6.74968T",
     "Actual": "",
     "Unit": "$",
     "Scale": "T",
@@ -8139,6 +8139,30 @@
     "Actual": "",
     "Unit": "cf",
     "Scale": "B",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-31T21:00:00.000Z",
+    "Event": "NZIER Business Confidence",
+    "Country": "NZD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "43",
+    "Actual": "",
+    "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2026-12-31T21:30:00.000Z",
+    "Event": "Fed Balance Sheet",
+    "Country": "USD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "6.74968T",
+    "Actual": "",
+    "Unit": "$",
+    "Scale": "T",
     "Source": "TradingView"
   }
 ]
