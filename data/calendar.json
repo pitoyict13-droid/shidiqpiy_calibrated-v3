@@ -5736,7 +5736,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "103",
-    "Actual": "",
+    "Actual": "103.2",
     "Unit": "",
     "Scale": "",
     "Source": "TradingView"
@@ -5747,8 +5747,8 @@
     "Country": "JPY",
     "Importance": 2,
     "Forecast": "",
-    "Previous": "",
-    "Actual": "",
+    "Previous": "102.9",
+    "Actual": "103.7",
     "Unit": "",
     "Scale": "",
     "Source": "TradingView"
@@ -5760,7 +5760,7 @@
     "Importance": 2,
     "Forecast": "2.6%",
     "Previous": "2.2%",
-    "Actual": "",
+    "Actual": "2.6%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -5772,7 +5772,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "2.2%",
-    "Actual": "",
+    "Actual": "2.2%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -5784,7 +5784,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "0.5%",
-    "Actual": "",
+    "Actual": "0.4%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -5796,7 +5796,7 @@
     "Importance": 3,
     "Forecast": "",
     "Previous": "2.3%",
-    "Actual": "",
+    "Actual": "2.5%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -5808,7 +5808,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "103.1",
-    "Actual": "",
+    "Actual": "103.6",
     "Unit": "",
     "Scale": "",
     "Source": "TradingView"
@@ -5820,7 +5820,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "0.68%",
-    "Actual": "",
+    "Actual": "0%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -5832,7 +5832,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "2.18%",
-    "Actual": "",
+    "Actual": "2.18%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -5844,7 +5844,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "57",
-    "Actual": "",
+    "Actual": "54.3",
     "Unit": "",
     "Scale": "",
     "Source": "TradingView"
@@ -5856,7 +5856,7 @@
     "Importance": 2,
     "Forecast": "-21",
     "Previous": "-22",
-    "Actual": "",
+    "Actual": "-22",
     "Unit": "",
     "Scale": "",
     "Source": "TradingView"
@@ -7378,7 +7378,7 @@
     "Event": "Tokyo Core CPI YoY",
     "Country": "JPY",
     "Importance": 1,
-    "Forecast": "",
+    "Forecast": "3.2%",
     "Previous": "2.9%",
     "Actual": "",
     "Unit": "%",
@@ -7402,7 +7402,7 @@
     "Event": "Unemployment Rate",
     "Country": "JPY",
     "Importance": 2,
-    "Forecast": "",
+    "Forecast": "2.4%",
     "Previous": "2.4%",
     "Actual": "",
     "Unit": "%",
@@ -7426,7 +7426,7 @@
     "Event": "Housing Starts YoY",
     "Country": "JPY",
     "Importance": 2,
-    "Forecast": "",
+    "Forecast": "0.4%",
     "Previous": "-10%",
     "Actual": "",
     "Unit": "%",
