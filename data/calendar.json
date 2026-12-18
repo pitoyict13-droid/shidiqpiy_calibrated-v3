@@ -136,7 +136,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "104.8",
-    "Actual": "104.15",
+    "Actual": "104.12",
     "Unit": "",
     "Scale": "",
     "Source": "TradingView"
@@ -2958,7 +2958,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "194K",
-    "Actual": "191.75K",
+    "Actual": "192.25K",
     "Unit": "",
     "Scale": "K",
     "Source": "TradingView"
@@ -2970,7 +2970,7 @@
     "Importance": 2,
     "Forecast": "191K",
     "Previous": "181K",
-    "Actual": "193K",
+    "Actual": "195K",
     "Unit": "",
     "Scale": "K",
     "Source": "TradingView"
@@ -2982,7 +2982,7 @@
     "Importance": 1,
     "Forecast": "1715K",
     "Previous": "1712K",
-    "Actual": "1661K",
+    "Actual": "1653K",
     "Unit": "",
     "Scale": "K",
     "Source": "TradingView"
@@ -5867,8 +5867,8 @@
     "Country": "JPY",
     "Importance": 3,
     "Forecast": "1.5%",
-    "Previous": "",
-    "Actual": "",
+    "Previous": "1.25%",
+    "Actual": "1.5%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -5879,8 +5879,8 @@
     "Country": "GBP",
     "Importance": 3,
     "Forecast": "-0.2%",
-    "Previous": "0.7%",
-    "Actual": "",
+    "Previous": "0.6%",
+    "Actual": "0.3%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -5891,8 +5891,8 @@
     "Country": "GBP",
     "Importance": 2,
     "Forecast": "2.4%",
-    "Previous": "2.3%",
-    "Actual": "",
+    "Previous": "1.9%",
+    "Actual": "2.7%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -5904,7 +5904,7 @@
     "Importance": 1,
     "Forecast": "-0.5%",
     "Previous": "0.9%",
-    "Actual": "",
+    "Actual": "0.1%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -5915,8 +5915,8 @@
     "Country": "GBP",
     "Importance": 1,
     "Forecast": "2.7%",
-    "Previous": "2.5%",
-    "Actual": "",
+    "Previous": "2.1%",
+    "Actual": "2.9%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
