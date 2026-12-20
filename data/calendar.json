@@ -7230,6 +7230,16 @@
     "Source": "TradingView"
   },
   {
+    "Date": "2026-12-23T20:05:00-05:00",
+    "Event": "BOJ Gov Ueda Speaks",
+    "Country": "JPY",
+    "Importance": 3,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
+  },
+  {
     "Date": "2026-12-24T05:00:00.000Z",
     "Event": "Leading Economic Index Final",
     "Country": "JPY",
