@@ -8234,5 +8234,17 @@
     "Unit": "",
     "Scale": "M",
     "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-03T22:00:00.000Z",
+    "Event": "S&P Global Manufacturing PMI Final",
+    "Country": "AUD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
   }
 ]
