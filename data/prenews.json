@@ -1,36 +1,4 @@
 {
-  "2026-12-16T00:30:00.000Z|S&P Global Services PMI Flash": {
-    "capturedAt": "2026-12-16T00:26:30.159Z",
-    "gold": 3688.27002,
-    "forex": {
-      "EUR": 0.929738,
-      "GBP": 0.778859,
-      "JPY": 161.875849,
-      "CHF": 0.868046,
-      "AUD": 1.553391,
-      "CAD": 1.442207
-    },
-    "crypto": {
-      "BTC/USD": 44458.81,
-      "ETH/USD": 1387.48
-    }
-  },
-  "2026-12-16T00:30:00.000Z|S&P Global Manufacturing PMI Flash": {
-    "capturedAt": "2026-12-16T00:26:30.159Z",
-    "gold": 3688.27002,
-    "forex": {
-      "EUR": 0.929738,
-      "GBP": 0.778859,
-      "JPY": 161.875849,
-      "CHF": 0.868046,
-      "AUD": 1.553391,
-      "CAD": 1.442207
-    },
-    "crypto": {
-      "BTC/USD": 44458.81,
-      "ETH/USD": 1387.48
-    }
-  },
   "2026-12-16T12:00:00.000Z|MBA 5/1 ARM Contract Rate": {
     "capturedAt": "2026-12-16T11:54:09.101Z",
     "gold": 3657.139893,
