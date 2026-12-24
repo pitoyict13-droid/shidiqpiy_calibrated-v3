@@ -7236,7 +7236,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "4.2%",
-    "Actual": "",
+    "Actual": "3.7%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7247,8 +7247,8 @@
     "Country": "JPY",
     "Importance": 2,
     "Forecast": "",
-    "Previous": "728B",
-    "Actual": "",
+    "Previous": "730.9B",
+    "Actual": "-198B",
     "Unit": "¥",
     "Scale": "B",
     "Source": "TradingView"
@@ -7259,8 +7259,8 @@
     "Country": "JPY",
     "Importance": 2,
     "Forecast": "",
-    "Previous": "793.9B",
-    "Actual": "",
+    "Previous": "793.7B",
+    "Actual": "-12.7B",
     "Unit": "¥",
     "Scale": "B",
     "Source": "TradingView"
@@ -9229,6 +9229,30 @@
     "Actual": "",
     "Unit": "",
     "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-06T23:50:00.000Z",
+    "Event": "Bond Investment by Foreigners",
+    "Country": "JPY",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Unit": "¥",
+    "Scale": "B",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-06T23:50:00.000Z",
+    "Event": "Foreign Stock Investment",
+    "Country": "JPY",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Unit": "¥",
+    "Scale": "B",
     "Source": "TradingView"
   }
 ]
