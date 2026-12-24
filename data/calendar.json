@@ -1178,7 +1178,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "2%",
-    "Actual": "0.2%",
+    "Actual": "0.1%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -1214,7 +1214,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "0.9%",
-    "Actual": "1.2%",
+    "Actual": "1.1%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -2432,7 +2432,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "-0.59M",
-    "Actual": "-0.53M",
+    "Actual": "-0.532M",
     "Unit": "",
     "Scale": "M",
     "Source": "TradingView"
@@ -2492,7 +2492,7 @@
     "Importance": 2,
     "Forecast": "1.5M",
     "Previous": "3.288M",
-    "Actual": "2.36M",
+    "Actual": "2.361M",
     "Unit": "",
     "Scale": "M",
     "Source": "TradingView"
@@ -2504,7 +2504,7 @@
     "Importance": 1,
     "Forecast": "1.753M",
     "Previous": "1.193M",
-    "Actual": "5.89M",
+    "Actual": "5.894M",
     "Unit": "",
     "Scale": "M",
     "Source": "TradingView"
@@ -2516,7 +2516,7 @@
     "Importance": 2,
     "Forecast": "1.681M",
     "Previous": "1.138M",
-    "Actual": "4.42M",
+    "Actual": "4.415M",
     "Unit": "",
     "Scale": "M",
     "Source": "TradingView"
@@ -2576,7 +2576,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "0.453M",
-    "Actual": "-0.18M",
+    "Actual": "-0.184M",
     "Unit": "",
     "Scale": "M",
     "Source": "TradingView"
@@ -4823,7 +4823,7 @@
     "Country": "USD",
     "Importance": 1,
     "Forecast": "",
-    "Previous": "-0.53M",
+    "Previous": "-0.532M",
     "Actual": "-0.257M",
     "Unit": "",
     "Scale": "M",
@@ -4883,7 +4883,7 @@
     "Country": "USD",
     "Importance": 2,
     "Forecast": "0.8M",
-    "Previous": "2.36M",
+    "Previous": "2.361M",
     "Actual": "-2.074M",
     "Unit": "",
     "Scale": "M",
@@ -4895,7 +4895,7 @@
     "Country": "USD",
     "Importance": 1,
     "Forecast": "1.4M",
-    "Previous": "5.89M",
+    "Previous": "5.894M",
     "Actual": "0.637M",
     "Unit": "",
     "Scale": "M",
@@ -4907,7 +4907,7 @@
     "Country": "USD",
     "Importance": 2,
     "Forecast": "2M",
-    "Previous": "4.42M",
+    "Previous": "4.415M",
     "Actual": "3.109M",
     "Unit": "",
     "Scale": "M",
@@ -4967,7 +4967,7 @@
     "Country": "USD",
     "Importance": 2,
     "Forecast": "",
-    "Previous": "-0.18M",
+    "Previous": "-0.184M",
     "Actual": "0.746M",
     "Unit": "",
     "Scale": "M",
@@ -5064,7 +5064,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "1940.3B",
-    "Actual": "728B",
+    "Actual": "730.9B",
     "Unit": "¥",
     "Scale": "B",
     "Source": "TradingView"
@@ -5076,7 +5076,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "682.5B",
-    "Actual": "793.9B",
+    "Actual": "793.7B",
     "Unit": "¥",
     "Scale": "B",
     "Source": "TradingView"
@@ -7288,13 +7288,23 @@
     "Source": "ForexFactory"
   },
   {
+    "Date": "2026-12-23T22:44:00-05:00",
+    "Event": "BOJ Gov Ueda Speaks",
+    "Country": "JPY",
+    "Importance": 3,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Source": "ForexFactory"
+  },
+  {
     "Date": "2026-12-24T05:00:00.000Z",
     "Event": "Leading Economic Index Final",
     "Country": "JPY",
     "Importance": 2,
     "Forecast": "",
-    "Previous": "-1.5",
-    "Actual": "",
+    "Previous": "-1.2",
+    "Actual": "0.2",
     "Unit": "",
     "Scale": "",
     "Source": "TradingView"
@@ -7306,7 +7316,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "1.4%",
-    "Actual": "",
+    "Actual": "-0.1%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -9253,6 +9263,18 @@
     "Actual": "",
     "Unit": "¥",
     "Scale": "B",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-07T09:00:00.000Z",
+    "Event": "Overall Comprehensive Risk",
+    "Country": "GBP",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "8.99",
+    "Actual": "",
+    "Unit": "",
+    "Scale": "",
     "Source": "TradingView"
   }
 ]
