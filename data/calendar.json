@@ -7460,7 +7460,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "0%",
-    "Actual": "",
+    "Actual": "-0.1%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7472,7 +7472,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "2.3%",
-    "Actual": "",
+    "Actual": "2.4%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7484,7 +7484,7 @@
     "Importance": 1,
     "Forecast": "3.2%",
     "Previous": "2.9%",
-    "Actual": "",
+    "Actual": "3.1%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7496,7 +7496,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "2.8%",
-    "Actual": "",
+    "Actual": "3.1%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7508,7 +7508,7 @@
     "Importance": 2,
     "Forecast": "2.4%",
     "Previous": "2.4%",
-    "Actual": "",
+    "Actual": "2.5%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7520,7 +7520,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "2.5%",
-    "Actual": "",
+    "Actual": "2.6%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -9695,6 +9695,30 @@
     "Actual": "",
     "Unit": "$",
     "Scale": "T",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-07T23:30:00.000Z",
+    "Event": "Household Spending MoM",
+    "Country": "JPY",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "1.9%",
+    "Actual": "",
+    "Unit": "%",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-07T23:30:00.000Z",
+    "Event": "Household Spending YoY",
+    "Country": "JPY",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "-1.4%",
+    "Actual": "",
+    "Unit": "%",
+    "Scale": "",
     "Source": "TradingView"
   }
 ]
