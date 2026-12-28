@@ -7544,7 +7544,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "3.9%",
-    "Actual": "",
+    "Actual": "2.4%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7556,7 +7556,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "-1.1%",
-    "Actual": "",
+    "Actual": "13.6%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7568,7 +7568,7 @@
     "Importance": 2,
     "Forecast": "",
     "Previous": "2.4%",
-    "Actual": "",
+    "Actual": "-1.1%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7580,7 +7580,7 @@
     "Importance": 2,
     "Forecast": "2.4%",
     "Previous": "3.7%",
-    "Actual": "",
+    "Actual": "2.2%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7592,7 +7592,7 @@
     "Importance": 2,
     "Forecast": "1.2%",
     "Previous": "-1.6%",
-    "Actual": "",
+    "Actual": "0.2%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -7604,7 +7604,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "0.6%",
-    "Actual": "",
+    "Actual": "3%",
     "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
@@ -10138,6 +10138,78 @@
     "Previous": "",
     "Actual": "",
     "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-11T00:01:00.000Z",
+    "Event": "RICS House Price Balance",
+    "Country": "GBP",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "-41",
+    "Actual": "",
+    "Unit": "",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-11T00:01:00.000Z",
+    "Event": "Rightmove House Price Index MoM",
+    "Country": "GBP",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "-2.9%",
+    "Actual": "",
+    "Unit": "%",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-11T00:01:00.000Z",
+    "Event": "Rightmove House Price Index YoY",
+    "Country": "GBP",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "-1.2%",
+    "Actual": "",
+    "Unit": "%",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-11T00:30:00.000Z",
+    "Event": "Balance of Trade",
+    "Country": "AUD",
+    "Importance": 3,
+    "Forecast": "",
+    "Previous": "1.538B",
+    "Actual": "",
+    "Unit": "A$",
+    "Scale": "B",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-11T00:30:00.000Z",
+    "Event": "Australia-Building permits-Building Approvals",
+    "Country": "AUD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "-1.1%",
+    "Actual": "",
+    "Unit": "%",
+    "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-11T00:30:00.000Z",
+    "Event": "Building Approvals YoY",
+    "Country": "AUD",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "7.4%",
+    "Actual": "",
+    "Unit": "%",
     "Scale": "",
     "Source": "TradingView"
   }
