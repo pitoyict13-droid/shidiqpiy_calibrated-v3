@@ -10596,5 +10596,29 @@
     "Unit": "",
     "Scale": "",
     "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-12T23:50:00.000Z",
+    "Event": "Broad Money",
+    "Country": "JPY",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "2345.7T",
+    "Actual": "",
+    "Unit": "¥",
+    "Scale": "T",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-12T23:50:00.000Z",
+    "Event": "Money Supply M2",
+    "Country": "JPY",
+    "Importance": 2,
+    "Forecast": "",
+    "Previous": "1296.1T",
+    "Actual": "",
+    "Unit": "¥",
+    "Scale": "T",
+    "Source": "TradingView"
   }
 ]
