@@ -8264,7 +8264,7 @@
     "Importance": 1,
     "Forecast": "",
     "Previous": "-101B",
-    "Actual": "",
+    "Actual": "-79B",
     "Unit": "cf",
     "Scale": "B",
     "Source": "TradingView"
@@ -9811,7 +9811,7 @@
     "Country": "USD",
     "Importance": 1,
     "Forecast": "",
-    "Previous": "",
+    "Previous": "-79B",
     "Actual": "",
     "Unit": "cf",
     "Scale": "B",
@@ -11231,6 +11231,18 @@
     "Actual": "",
     "Unit": "",
     "Scale": "",
+    "Source": "TradingView"
+  },
+  {
+    "Date": "2027-01-14T15:30:00.000Z",
+    "Event": "EIA Natural Gas Stocks Change",
+    "Country": "USD",
+    "Importance": 1,
+    "Forecast": "",
+    "Previous": "",
+    "Actual": "",
+    "Unit": "cf",
+    "Scale": "B",
     "Source": "TradingView"
   }
 ]
