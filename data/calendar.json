@@ -1,17 +1,5 @@
 [
   {
-    "Date": "2026-12-23T02:00:00.000Z",
-    "Event": "Money Supply M3",
-    "Country": "NZD",
-    "Importance": 2,
-    "Forecast": "",
-    "Previous": "461.5B",
-    "Actual": "467.7B",
-    "Unit": "NZ$",
-    "Scale": "B",
-    "Source": "TradingView"
-  },
-  {
     "Date": "2026-12-23T12:00:00.000Z",
     "Event": "MBA 5/1 ARM Contract Rate",
     "Country": "USD",
